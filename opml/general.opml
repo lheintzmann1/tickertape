@@ -113,6 +113,7 @@
           <outline type="rss" text="[Reddit] r/Bogleheads" title="[Reddit] r/Bogleheads" xmlUrl="https://www.reddit.com/r/Bogleheads/.rss" htmlUrl="https://www.reddit.com/r/Bogleheads/"/>
           <outline type="rss" text="[Reddit] r/ETFs" title="[Reddit] r/ETFs" xmlUrl="https://www.reddit.com/r/ETFs/.rss" htmlUrl="https://www.reddit.com/r/ETFs/"/>
           <outline type="rss" text="[Google News FR] ETFs (French news)" title="[Google News FR] ETFs (French news)" xmlUrl="https://news.google.com/rss/search?q=ETF+bourse+when%3A7d&amp;hl=fr&amp;gl=FR&amp;ceid=FR:fr" htmlUrl="https://news.google.com/search?q=ETF+bourse+when%3A7d&amp;hl=fr&amp;gl=FR&amp;ceid=FR:fr"/>
+          <outline type="rss" text="ETF Prince (X)" title="ETF Prince (X)" xmlUrl="https://xitter.cf/ETF_Prince/rss" htmlUrl="https://xitter.cf/ETF_Prince"/>
         </outline>
         <outline text="Macro, central banks &amp; energy" title="Macro, central banks &amp; energy">
           <outline type="rss" text="ECB — Press releases &amp; speeches" title="ECB — Press releases &amp; speeches" xmlUrl="https://www.ecb.europa.eu/rss/press.html" htmlUrl="https://www.ecb.europa.eu/"/>
